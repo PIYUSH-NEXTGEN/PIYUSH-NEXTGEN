@@ -18,7 +18,7 @@
 | **Programming Languages** | Python, Go, JavaScript, TypeScript, SQL |
 | **Frontend** | React,Vite, Tailwind CSS |
 | **Backend** | FastAPI, Node.js, Fastify, Pydantic |
-| **Databases & ORM** | PostgreSQL, MySQL, SQLite, Redis, SQLAlchemy |
+| **Databases & ORM** | PostgreSQL, SQLite, SQLAlchemy |
 | **AI / ML** | Scikit-learn, TensorFlow, Supervised & Unsupervised Learning, NumPy, Pandas, Matplotlib, Seaborn |
 | **DevOps & Deployment** | Render, Vercel, Neon DB, Supabase, Cloudfare|
 
